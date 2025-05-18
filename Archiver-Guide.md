@@ -39,7 +39,8 @@ All recap work should be done on the `recap` branch to keep it separate from the
     * Node examples: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
     * Edge examples: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
 
-      * Important: The names (`liz`, `nerissa`, etc.) **must** come from the given list—don’t make up your own.
+**Important:** The names (`liz`, `nerissa`, etc.) **must** come from the list in [Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes)—don’t make up your own.
+
 * Place node recaps in the `nodes` folder, and edge recaps in the `edges` folder.
 ![image](https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a)
 
