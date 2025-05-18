@@ -18,7 +18,7 @@ Before we get into the changes in the new workflow, here are some notes on every
   * Since your recap is based on your timestamps, it helps to keep a bullet-point list of timestamps on the side, placing them in right after you're done with your recap. You should already have this mentally mapped out when you draft your outline.
 
 ## Workflow
-
+### GitHub
 We've moved from HackMD to GitHub for better data syncing and version tracking. Things are more structured here, so please follow these guidelines when creating your recaps.
 
 If you’re familiar with Git—cloning a repo and working locally—this should be straightforward, but you should still go through this guide.
