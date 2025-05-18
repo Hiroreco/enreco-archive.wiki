@@ -1,7 +1,3 @@
-Here’s your revised and polished version of the **Archiver Guide 2: Electric Boogaloo**, with clearer structure and cleaner wording, while keeping the original tone and content intact:
-
----
-
 # Archiver Guide 2: Electric Boogaloo
 
 ## Writing Feedback
@@ -39,20 +35,26 @@ All recap work should be done on the `recap` branch. Walt and I will handle merg
 
 #### ✦ Creating and Storing a Recap
 
-* Recaps live in `/recap-data`, sorted by `chapter` and `day` folders.
-  ![Folder Structure](https://github.com/user-attachments/assets/a5994d08-eebc-46fc-9745-c984b8431c25)
+Recaps live in `/recap-data`, sorted by `chapter` and `day` folders:
 
-* To create a new recap, make a `.md` file in the correct folder.
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/a5994d08-eebc-46fc-9745-c984b8431c25" alt="folder structure" width="400"/>
+</div>
 
-  **Naming format:**
+To create a new recap, make a `.md` file in the correct folder.
 
-  * Node recaps: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
-  * Edge recaps: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
+**Naming format:**
 
-  ⚠️ **Names (`liz`, `nerissa`, etc.) must come from the official list in [[Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes)](https://github.com/Hiroreco/enreco-archive/wiki/Notes).** No made-up names.
+* Node recaps: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
+* Edge recaps: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
 
-* Node recaps go in the `nodes` folder. Edge recaps go in the `edges` folder.
-  ![Node/Edge Folders](https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a)
+⚠️ **Names (`liz`, `nerissa`, etc.) must come from the official list in [[Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes)](https://github.com/Hiroreco/enreco-archive/wiki/Notes).** No made-up names.
+
+Node recaps go in the `nodes` folder. Edge recaps go in the `edges` folder:
+
+<div>
+  <img src="https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a" alt="nodes and edges" width="400"/>
+</div>
 
 ---
 
@@ -67,9 +69,12 @@ All recap work should be done on the `recap` branch. Walt and I will handle merg
 
   * Examples: `added liz-c2d8`, `updated title for liz-nerissa-c2d3`
 
-* To edit later: click the file → **Edit** → make changes → commit again.
-  ![Editing](https://github.com/user-attachments/assets/c8eed894-7151-470c-b402-fca3ee456199)
-  ![Committing](https://github.com/user-attachments/assets/99c43d61-5ab8-4417-8eb5-8170ba0ddb28)
+To update a recap:
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/c8eed894-7151-470c-b402-fca3ee456199" alt="editing a file" width="49%"/>
+  <img src="https://github.com/user-attachments/assets/99c43d61-5ab8-4417-8eb5-8170ba0ddb28" alt="committing changes" width="49%"/>
+</div>
 
 ---
 
@@ -102,8 +107,11 @@ Some tag formats have changed (Chapter 2 has already been updated—you don’t 
 
 ### Relationship Cards
 
-For relationship cards, always include the **title as a comment at the top** of the file.
-![Relationship Card Format](https://github.com/user-attachments/assets/358f5281-d7c6-4f3f-8223-d3515daa527a)
+For relationship cards, always include the **title as a comment at the top** of the file:
+
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/358f5281-d7c6-4f3f-8223-d3515daa527a" alt="relationship card title format" width="400"/>
+</div>
 
 ---
 
