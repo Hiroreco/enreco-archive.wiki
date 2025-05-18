@@ -14,8 +14,8 @@ Before we get into the changes in the new workflow, here are some notes on every
 
 * **Timestamps**
 
-  * Some of you wrote the recap first and added timestamps later—don’t do this. Add your timestamps immediately after finishing the recap, otherwise it’s easy to forget and annoying to go back and fix later.
-  * Since your recap is based on your timestamps, it helps to keep a bullet-point list of timestamps on the side, placing them as you go. You should already have this mentally mapped out when you draft your outline.
+  * Some of you wrote the recap first and added timestamps much later—don’t do this. Add your timestamps immediately after finishing the recap, otherwise it’s easy to forget and annoying to go back and fix later.
+  * Since your recap is based on your timestamps, it helps to keep a bullet-point list of timestamps on the side, placing them in right after you're done with your recap. You should already have this mentally mapped out when you draft your outline.
 
 ## Workflow
 
