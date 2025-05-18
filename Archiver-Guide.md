@@ -29,8 +29,6 @@ If you're already comfortable with Git—cloning a repo and working locally—th
 
 All recap work should be done on the `recap` branch. Walt and I will handle merging into the live site.
 
----
-
 ### How to Create a Recap
 
 #### ✦ Creating and Storing a Recap
@@ -38,7 +36,7 @@ All recap work should be done on the `recap` branch. Walt and I will handle merg
 Recaps live in `/recap-data`, sorted by `chapter` and `day` folders:
 
 <div style="text-align: center;">
-  <img src="https://github.com/user-attachments/assets/a5994d08-eebc-46fc-9745-c984b8431c25" alt="folder structure" width="400"/>
+  
 </div>
 
 To create a new recap, make a `.md` file in the correct folder.
@@ -48,12 +46,13 @@ To create a new recap, make a `.md` file in the correct folder.
 * Node recaps: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
 * Edge recaps: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
 
-⚠️ **Names (`liz`, `nerissa`, etc.) must come from the official list in [[Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes)](https://github.com/Hiroreco/enreco-archive/wiki/Notes).** No made-up names.
+⚠️ **Names (`liz`, `nerissa`, etc.) must come from the official list in [Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes). No made-up names.** 
 
-Node recaps go in the `nodes` folder. Edge recaps go in the `edges` folder:
+Node recaps go in the `nodes` folder. Edge recaps go in the `edges` folder.
 
-<div>
-  <img src="https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a" alt="nodes and edges" width="400"/>
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/a5994d08-eebc-46fc-9745-c984b8431c25" alt="folder structure" width="49%"/>
+  <img src="https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a" alt="nodes and edges" width="49%"/>
 </div>
 
 ---
@@ -107,7 +106,7 @@ Some tag formats have changed (Chapter 2 has already been updated—you don’t 
 
 ### Relationship Cards
 
-For relationship cards, always include the **title as a comment at the top** of the file:
+For relationship cards, always include the **title as a comment at the top** of the file, with the "title:" part as well:
 
 <div style="text-align: center;">
   <img src="https://github.com/user-attachments/assets/358f5281-d7c6-4f3f-8223-d3515daa527a" alt="relationship card title format" width="400"/>
