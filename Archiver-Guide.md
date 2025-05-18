@@ -9,7 +9,7 @@ Before we get into the changes in the new workflow, here are some notes on every
   * If an event is covered in multiple POVs (like dungeons or parties), and it’s not directly relevant to your POV, don’t go into too much detail. A brief mention or general summary is enough.
   * Focus on details only when something is crucial or genuinely funny.
   * You don’t need to list every single interaction with other POVs—only include ones that carry actual significance.
-  * That said, don’t make your recaps too short. It’s better to have a well-paced summary with fewer but more meaningful events than a list of many events where each is only a sentence long.
+  * That said, don’t make your recaps too "listy". It’s better to have a well-paced summary with fewer but more meaningful events than a list of many events where each is only a sentence long.
   * Remember: **this is a recap**, not a full transcript. You don’t need to cover absolutely everything.
 
 * **Timestamps**
