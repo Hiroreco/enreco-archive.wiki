@@ -30,6 +30,8 @@ All recap work should be done on the `recap` branch to keep it separate from the
 #### Creating and Storing a Recap
 
 * Recaps are stored in `/recap-data`, organized by `chapter` and `day` folders.
+![image](https://github.com/user-attachments/assets/a5994d08-eebc-46fc-9745-c984b8431c25)
+
 * To create a recap, make a new `.md` file in the appropriate chapter/day folder.
 
   * Follow this naming format:
@@ -39,16 +41,21 @@ All recap work should be done on the `recap` branch to keep it separate from the
 
       * Important: The names (`liz`, `nerissa`, etc.) **must** come from the given list—don’t make up your own.
 * Place node recaps in the `nodes` folder, and edge recaps in the `edges` folder.
+![image](https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a)
+
 
 #### Writing the Recap
 
 * The writing process is the same—use Markdown. To preview your recap, use the **“Preview”** tab.
 
   * Tip: You can write your recap in your preferred text editor (or HackMD) and then paste it in.
-* Once you’re done, click “Save.” A window will pop up asking for a commit message—think of it like confirming a transaction.
+* Once you’re done, click “Commit changes” A window will pop up asking for a commit message—think of it like confirming a transaction.
 
   * Write a clear message like “added liz-c2d8” or “updated title for liz-nerissa-c2d3,” then click Commit.
 * To edit or update a recap later, just click the file, hit **“Edit,”** and follow the same process.
+![image](https://github.com/user-attachments/assets/c8eed894-7151-470c-b402-fca3ee456199)
+![image](https://github.com/user-attachments/assets/99c43d61-5ab8-4417-8eb5-8170ba0ddb28)
+
 
 #### Special Tags
 
@@ -72,6 +79,8 @@ Some tag rules have changed (no need to update Chapter 2—I’ve done that alre
 #### About Relationship Cards
 
 For relationship cards, make sure to **include the title** (in comment form) at the very top of the file.
+![image](https://github.com/user-attachments/assets/358f5281-d7c6-4f3f-8223-d3515daa527a)
+
 
 ---
 
