@@ -14,7 +14,7 @@ Before we get into the changes in the new workflow, here are some notes on every
   * Focus on details only when something is crucial or genuinely funny.
   * You don’t need to list every single interaction with other POVs—only include ones that carry actual significance.
   * That said, don’t make your recaps too short. It’s better to have a well-paced summary with fewer but more meaningful events than a list of many events where each is only a sentence long.
-  * Remember: this is a recap, not a full transcript. You don’t need to cover absolutely everything.
+  * Remember: **this is a recap**, not a full transcript. You don’t need to cover absolutely everything.
 
 * **Timestamps**
 
@@ -41,18 +41,18 @@ All recap work should be done on the `recap` branch to keep it separate from the
     * Node examples: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
     * Edge examples: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
 
-      * Important: The names (`liz`, `nerissa`, etc.) must come from the approved list—don’t make up your own.
+      * Important: The names (`liz`, `nerissa`, etc.) **must** come from the given list—don’t make up your own.
 * Place node recaps in the `nodes` folder, and edge recaps in the `edges` folder.
 
 #### Writing the Recap
 
-* The writing process is the same—use Markdown. To preview your recap, use the “Preview” tab.
+* The writing process is the same—use Markdown. To preview your recap, use the **“Preview”** tab.
 
   * Tip: You can write your recap in your preferred text editor (or HackMD) and then paste it in.
 * Once you’re done, click “Save.” A window will pop up asking for a commit message—think of it like confirming a transaction.
 
   * Write a clear message like “added liz-c2d8” or “updated title for liz-nerissa-c2d3,” then click Commit.
-* To edit or update a recap later, just click the file, hit “Edit,” and follow the same process.
+* To edit or update a recap later, just click the file, hit **“Edit,”** and follow the same process.
 
 #### Special Tags
 
@@ -75,7 +75,7 @@ Some tag rules have changed (no need to update Chapter 2—I’ve done that alre
 
 #### About Relationship Cards
 
-For relationship cards, make sure to include the title (in comment form) at the very top of the file.
+For relationship cards, make sure to **include the title** (in comment form) at the very top of the file.
 
 ---
 
