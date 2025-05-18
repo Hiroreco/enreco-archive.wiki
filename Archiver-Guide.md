@@ -1,7 +1,3 @@
-Sure! Here's your revised version with improved wording while keeping your original style, flow, and content intact:
-
----
-
 # Archiver Guide 2: Electric Boogaloo
 
 ## Writing Feedback
