@@ -1,88 +1,110 @@
+Here’s your revised and polished version of the **Archiver Guide 2: Electric Boogaloo**, with clearer structure and cleaner wording, while keeping the original tone and content intact:
+
+---
+
 # Archiver Guide 2: Electric Boogaloo
 
 ## Writing Feedback
 
-Before we get into the changes in the new workflow, here are some notes on everyone’s recap styles so we can work more smoothly in Chapter 3—and ideally start updating daily and on time:
+Before we dive into the new workflow, here are a few notes on everyone’s recap styles. These should help us work more smoothly in Chapter 3—and ideally keep things updated daily and on time:
 
-* **Length and Details**
+### ✦ Length and Details
 
-  * If an event is covered in multiple POVs (like dungeons or parties), and it’s not directly relevant to your POV, don’t go into too much detail. A brief mention or general summary is enough.
-  * Focus on details only when something is crucial or genuinely funny.
-  * You don’t need to list every single interaction with other POVs—only include ones that carry actual significance.
-  * That said, don’t make your recaps too "listy". It’s better to have a well-paced summary with fewer but more meaningful events than a list of many events where each is only a sentence long.
-  * Remember: **this is a recap**, not a full transcript. You don’t need to cover absolutely everything.
+* If an event is covered in multiple POVs (like dungeons or parties) and it's not central to your POV, keep it brief. A short mention or general summary is enough.
+* Focus on what’s essential or genuinely funny.
+* Don’t include every single interaction with other POVs—just the ones that actually matter.
+* Avoid making your recaps too "listy." A well-paced recap with fewer but meaningful moments is better than a bullet list of events with minimal context.
+* Remember: **this is a recap**, not a transcript. You don’t need to cover absolutely everything.
 
-* **Timestamps**
+### ✦ Timestamps
 
-  * Some of you wrote the recap first and added timestamps much later—don’t do this. Add your timestamps immediately after finishing the recap, otherwise it’s easy to forget and annoying to go back and fix later.
-  * Since your recap is based on your timestamps, it helps to keep a bullet-point list of timestamps on the side, placing them in right after you're done with your recap. You should already have this mentally mapped out when you draft your outline.
-
-## Workflow
-### GitHub
-We've moved from HackMD to GitHub for better data syncing and version tracking. Things are more structured here, so please follow these guidelines when creating your recaps.
-
-If you’re familiar with Git—cloning a repo and working locally—this should be straightforward, but you should still go through this guide.
-
-All recap work should be done on the `recap` branch to keep it separate from the live site. Walt and I will handle merging it into the main site.
-
-### How to Create a Recap
-
-#### Creating and Storing a Recap
-
-* Recaps are stored in `/recap-data`, organized by `chapter` and `day` folders.
-![image](https://github.com/user-attachments/assets/a5994d08-eebc-46fc-9745-c984b8431c25)
-
-* To create a recap, make a new `.md` file in the appropriate chapter/day folder.
-
-  * Follow this naming format:
-
-    * Node examples: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
-    * Edge examples: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
-
-**Important:** The names (`liz`, `nerissa`, etc.) **must** come from the list in [Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes)—don’t make up your own.
-
-* Place node recaps in the `nodes` folder, and edge recaps in the `edges` folder.
-![image](https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a)
-
-
-#### Writing the Recap
-
-* The writing process is the same—use Markdown. To preview your recap, use the **“Preview”** tab.
-
-  * Tip: You can write your recap in your preferred text editor (or HackMD) and then paste it in.
-* Once you’re done, click “Commit changes” A window will pop up asking for a commit message—think of it like confirming a transaction.
-
-  * Write a clear message like “added liz-c2d8” or “updated title for liz-nerissa-c2d3,” then click Commit.
-* To edit or update a recap later, just click the file, hit **“Edit,”** and follow the same process.
-![image](https://github.com/user-attachments/assets/c8eed894-7151-470c-b402-fca3ee456199)
-![image](https://github.com/user-attachments/assets/99c43d61-5ab8-4417-8eb5-8170ba0ddb28)
-
-
-#### Special Tags
-
-Some tag rules have changed (no need to update Chapter 2—I’ve done that already):
-
-* **Node Linkers:**
-  `[Title](#node:name)`
-  Example: `[Elizabeth](#node:liz)`
-
-* **Edge Linkers:**
-  `[Title](#edge:name1-name2)`
-  Example: `[Elizabeth-Nerissa](#edge:liz-nerissa)`
-  Note: Just write the title as `[Elizabeth-Nerissa]`; you no longer need to include the relationship name—the site autofills it.
-
-> For both types above, always use the names from the provided list.
-
-* **Big Timestamp:** `[Title](#embed:timestamp url)` — same as before
-* **Small Timestamp:** `[Title](timestamp url)` — same as before
-* **External Links:** `[Title](link)` — same as before
-
-#### About Relationship Cards
-
-For relationship cards, make sure to **include the title** (in comment form) at the very top of the file.
-![image](https://github.com/user-attachments/assets/358f5281-d7c6-4f3f-8223-d3515daa527a)
-
+* Don’t write your recap first and add timestamps later. Drop in your timestamps as you write—otherwise it’s easy to forget and annoying to backtrack.
+* Keep a bullet-point list of timestamps on the side as you go. You should already have a mental map of your timeline when drafting your recap.
 
 ---
 
-That’s it! Have fun writing—let’s keep things organized and consistent.
+## Workflow
+
+### GitHub
+
+We’ve moved from HackMD to GitHub for better version tracking and syncing. The structure here is more formal, so please follow these guidelines when submitting recaps.
+
+If you're already comfortable with Git—cloning a repo and working locally—this will be straightforward, but you should still read through everything.
+
+All recap work should be done on the `recap` branch. Walt and I will handle merging into the live site.
+
+---
+
+### How to Create a Recap
+
+#### ✦ Creating and Storing a Recap
+
+* Recaps live in `/recap-data`, sorted by `chapter` and `day` folders.
+  ![Folder Structure](https://github.com/user-attachments/assets/a5994d08-eebc-46fc-9745-c984b8431c25)
+
+* To create a new recap, make a `.md` file in the correct folder.
+
+  **Naming format:**
+
+  * Node recaps: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
+  * Edge recaps: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
+
+  ⚠️ **Names (`liz`, `nerissa`, etc.) must come from the official list in [[Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes)](https://github.com/Hiroreco/enreco-archive/wiki/Notes).** No made-up names.
+
+* Node recaps go in the `nodes` folder. Edge recaps go in the `edges` folder.
+  ![Node/Edge Folders](https://github.com/user-attachments/assets/e795de37-a4b3-4f70-9cf5-236c890d6c7a)
+
+---
+
+#### ✦ Writing the Recap
+
+* Write your recap in Markdown. Use the **Preview** tab to check formatting.
+
+  * You can draft it in a preferred editor (or HackMD) and paste it in when ready.
+
+* When done, click **“Commit changes.”**
+  Add a short, clear commit message—think of it like a title or changelog:
+
+  * Examples: `added liz-c2d8`, `updated title for liz-nerissa-c2d3`
+
+* To edit later: click the file → **Edit** → make changes → commit again.
+  ![Editing](https://github.com/user-attachments/assets/c8eed894-7151-470c-b402-fca3ee456199)
+  ![Committing](https://github.com/user-attachments/assets/99c43d61-5ab8-4417-8eb5-8170ba0ddb28)
+
+---
+
+### Tagging Rules
+
+Some tag formats have changed (Chapter 2 has already been updated—you don’t need to revise old entries).
+
+#### ✦ Node Linkers
+
+* `[Title](#node:name)`
+  Example: `[Elizabeth](#node:liz)`
+
+#### ✦ Edge Linkers
+
+* `[Title](#edge:name1-name2)`
+  Example: `[Elizabeth-Nerissa](#edge:liz-nerissa)`
+  Just write the title as `[Elizabeth-Nerissa]`; no need to include the relationship name—it will autofill on the site.
+
+⚠️ Always use the official names from the provided list.
+
+---
+
+### Other Tags
+
+* **Big Timestamp** → `[Title](#embed:timestamp url)`
+* **Small Timestamp** → `[Title](timestamp url)`
+* **External Links** → `[Title](link)`
+
+---
+
+### Relationship Cards
+
+For relationship cards, always include the **title as a comment at the top** of the file.
+![Relationship Card Format](https://github.com/user-attachments/assets/358f5281-d7c6-4f3f-8223-d3515daa527a)
+
+---
+
+That’s it! Have fun archiving!
