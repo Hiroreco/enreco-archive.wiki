@@ -106,7 +106,7 @@ Some tag formats have changed (Chapter 2 has already been updated—you don’t 
 
 ### Relationship Cards
 
-For relationship cards, always include the **title as a comment at the top** of the file, with the "title:" part as well:
+For relationship cards, always include the **title as a comment at the top** of the file (keyboard shortcut: `Ctrl + /`) , with the "title:" part as well:
 
 <div style="text-align: center;">
   <img src="https://github.com/user-attachments/assets/358f5281-d7c6-4f3f-8223-d3515daa527a" alt="relationship card title format" width="400"/>
