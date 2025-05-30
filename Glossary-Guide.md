@@ -34,9 +34,7 @@ Refer to the example cards if you're unsure of the structure.
 
 At the top of the file, include the **`properties` comment block**, which defines essential metadata displayed on the site.
 
-You can use the template provided here:
-`[]` *(Template to be filled in or linked)*
-(Each property is explained in the template for clarity.)
+You can use the template provided here: [Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes)
 
 ---
 
