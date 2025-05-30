@@ -71,7 +71,7 @@ Example:
 * `dungeon-of-atlantis-1.png`
 * `dungeon-of-atlantis-2.png`
 
-Their titles will be pulled from the content you've written in the card's body, in the order they appear.
+Their titles will be pulled from the content you've written in the card's content, in the order they appear.
 
 ---
 
