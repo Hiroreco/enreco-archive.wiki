@@ -29,7 +29,7 @@
 
 ---
 
-#### Glossary Headers
+### Glossary
 
 ```
 // In "recap-data/glossary/weapons/azure-claws.md"
