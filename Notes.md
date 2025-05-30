@@ -43,7 +43,7 @@
 ## Overview
 **Azure Claws**—a pair of razor-sharp, blue claws—are the weapons bestowed upon Fuwawa Abyssgard when she first arrived in the Kingdom of Libestal.
 
-### Details
+## Details
 Their vicious design is a stark contrast to Fuwawa’s fluffy and gentle demeanor, but for someone known as the Demon Guard Dog, it’s a fitting match.
 ...
 ```
