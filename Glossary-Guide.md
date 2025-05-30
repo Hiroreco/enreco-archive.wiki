@@ -4,6 +4,8 @@ The **Glossary** page displays information and images about various in-game elem
 
 This guide will walk you through the process of adding your own entry.
 
+> ⚠️ Since this is a major update, you will only be adding your entries on the `dev-glossary-page` instead of the `recap` page in order to not affect other workflows
+
 ---
 
 ### 📄 Creating an Entry
