@@ -45,7 +45,7 @@ You can use the template provided here: [Notes](https://github.com/Hiroreco/enre
 1. Go to:
    `shared-resources/images/glossary`
 
-2. Choose the same category as your entry.
+2. Choose the category of your entry.
 
 3. Create a folder with the **exact same name** as your entry's ID.
    For example:
