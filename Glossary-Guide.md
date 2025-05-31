@@ -51,7 +51,7 @@ You can use the template provided here: [Notes](https://github.com/Hiroreco/enre
    For example:
    `dungeon-of-atlantis/`
 
-4. Place all related images inside that folder.
+4. Place all related images inside that folder, keep in mind about their names (see below).
 
 ---
 
