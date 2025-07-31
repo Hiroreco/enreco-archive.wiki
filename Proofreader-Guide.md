@@ -22,7 +22,9 @@ ___
 * **#node** is used to redirect to a character card.  
 `(see [Fia](#node:fia))`  
 * **#text** is used for journal entries.  
-`[Hot Pink One's Day 7 Journal](#text:irys-journal-c2d7)`  
+`[Hot Pink One's Day 7 Journal](#text:irys-journal-c2d7)` 
+* **#entry** is used for glossary entries.  
+`[Libestal](#entry:libestal-ficta)`  
 
 ⚠️ Always use the official names from the provided list.
  <br> <br>
