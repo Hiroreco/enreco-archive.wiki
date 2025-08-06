@@ -36,7 +36,7 @@ These don’t contribute to character or story. Cut the fluff.
 >
 > But first—duty.
 >
-> Her confession would have to wait. With her comrades, she returned once more to Star Site: Chaos, piecing together the forgotten fragments of Hakos Baelz’s memory. Then, a battle with the Outlander—one final trial to prove her strength and resolve.
+> Her confession would have to wait. With her comrades, she ventured to Star Site: Chaos, piecing together the forgotten fragments of Hakos Baelz’s memory. Then, a battle with the Outlander—one final trial to prove her strength and resolve.
 >
 > Only once the chaos had settled did Cecilia kneel before the princess and speak her truth.
 >
