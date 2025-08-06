@@ -75,7 +75,7 @@ Example:
 >
 > But would Shiori even give him another chance? (see [Shiori-Gonathon](#edge:shiori-gonathon))
 
-* **Include meta tags at the start of each card"
+* **Include meta tags at the start of each card"**
 <img width="376" height="181" alt="edge-example" src="https://github.com/user-attachments/assets/a749d637-8e9f-4908-a055-a3678a1fc65f" />
 <img width="333" height="150" alt="node-example" src="https://github.com/user-attachments/assets/ae928883-2715-4f43-ab8e-a1a54cc55694" />
 
