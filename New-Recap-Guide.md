@@ -48,8 +48,6 @@ These don’t contribute to character or story. Cut the fluff.
 
 > Bijou bought a [gacha box](https://...) with the [3000 coins](https://...) Gonathon gave her. After many attempts, she finally got a [Stain hat](https://...)—a hat she thought was [very cute](https://...).
 
-Too many tiny timestamps distract from the narrative.
-
 ---
 
 Use only **1–2 timestamps per block**, and **save them for key, lasting moments** ✅:
