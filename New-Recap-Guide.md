@@ -1,7 +1,3 @@
-Got it. Here's your revised guideline text, keeping your tone and structure but improving flow, grammar, and clarity:
-
----
-
 **Don't do this ❌**
 
 * **Don't just list things out:**
