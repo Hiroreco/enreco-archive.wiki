@@ -96,7 +96,7 @@ Example:
 
 ---
 
-### Edge and Node
+**Edge and Node**
 
 * **Edge (relationship):** `[label](#edge:character1-character2)`
   → order doesn't matter
@@ -107,7 +107,7 @@ Example:
 
 ---
 
-### Timestamps
+**Timestamps**
 
 * **Small:** `[label](url)`
   → for minor moments
