@@ -40,7 +40,7 @@ These don’t contribute to character or story. Cut the fluff.
 >
 > Only once the chaos had settled did Cecilia kneel before the princess and speak her truth.
 >
-> It... didn’t go as she had hoped (see [Cecilia-Iphania](#edge:cecilia-iphania)).
+> It... didn’t go as she had hoped (see [Cecilia-Iphania](cecilia-iphania)).
 
 ---
 
