@@ -50,7 +50,7 @@ These don’t contribute to character or story. Cut the fluff.
 
 ---
 
-Use only **1–2 timestamps per block**, and **save them for key, lasting moments** ✅:
+* Use only **1–2 timestamps per block**, and **save them for key, lasting moments** ✅:
 
 > Bijou had spent all her savings trying to get a hat. It hadn’t gone well, to be honest. But with Gonathon’s encouragement—and his [generous donation](https://...)—she couldn’t quit now.
 >
