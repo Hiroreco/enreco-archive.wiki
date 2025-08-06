@@ -6,7 +6,7 @@
 >
 > Upon the defeat of the Outlander, Cecilia gets on her knees, serenades the princess, and confesses her love. Cecilia takes the princess’s word as an agreement; however, Gonathon and Princess Bijou tell her the truth, and that leaves her torn (see [Cecilia-Iphania]()).
 
-This is dry. You're just reporting events in order without emotion or focus.
+This comes off as dry. Don't just report events in order without emotion or focus. While flow and chronological order are important, emotion and storytelling are just as much or even more important.
 
 * **Don't include irrelevant details:**
 
@@ -16,7 +16,7 @@ This is dry. You're just reporting events in order without emotion or focus.
 >
 > When Cecilia got back, she bought 3 charms and used them to gain resistance and more health, etc.
 
-These don’t contribute to character or story. Cut the fluff.
+These don’t contribute to character or story. Watch out for and cut fluff such as this. Details can always be added back later if they turn out to be important.
 
 ---
 
