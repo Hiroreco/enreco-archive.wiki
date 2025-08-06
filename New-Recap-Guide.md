@@ -101,6 +101,8 @@ Example:
 * **Edge (relationship):** `[label](#edge:character1-character2)`
   → order doesn't matter
 
+  Example: `(see [Gigi-Kronii](#edge:gigi-kronii))`
+
 * **Node (character):** `[label](#node:character)`
 
 ---
