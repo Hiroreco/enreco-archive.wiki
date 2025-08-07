@@ -1,6 +1,6 @@
 **Don't do this ❌**
 
-* **Don't just list things out:**
+-   **Don't just list things out:**
 
 > Cecilia Immerkind returned from her journey afar and prepared a poem for her princess. Before that, she went to Star Site: Chaos with Fuwawa, Mococo, and Gigi. After that, she was challenged by the Outlander.
 >
@@ -8,7 +8,7 @@
 
 This comes off as dry. Don't just report events in order without emotion or focus. While flow and chronological order are important, emotion and storytelling are just as much or even more important.
 
-* **Don't include irrelevant details:**
+-   **Don't include irrelevant details:**
 
 > Cecilia started her conquest in Star Site: Chaos. The first puzzle requires players to defeat as many Stains as possible while the floor collapses beneath them with each step. The game ends when all players fall.
 >
@@ -22,11 +22,11 @@ These don’t contribute to character or story. Watch out for and cut fluff such
 
 **Do this ✅**
 
-* **Choose one part to emphasize.**
-  You don’t need to include everything that happened—just focus on what matters to the character’s ongoing story.
+-   **Choose one part to emphasize.**
+    You don’t need to include everything that happened—just focus on what matters to the character’s ongoing story.
 
-* **Tell a story.**
-  Each character has their own arc. Write like you’re continuing that arc. Get in their head.
+-   **Tell a story.**
+    Each character has their own arc. Write like you’re continuing that arc. Get in their head.
 
 ---
 
@@ -44,13 +44,13 @@ These don’t contribute to character or story. Watch out for and cut fluff such
 
 ---
 
-* **Don’t overload with timestamps.** No need to clutter with seconds-apart moments ❌.
+-   **Don’t overload with timestamps.** No need to clutter with seconds-apart moments ❌.
 
 > Bijou bought a [gacha box](https://...) with the [3000 coins](https://...) Gonathon gave her. After many attempts, she finally got a [Stain hat](https://...)—a hat she thought was [very cute](https://...).
 
 ---
 
-* Use only **1–2 timestamps per block**, and **save them for key, lasting moments** ✅:
+-   Use only **1–2 timestamps per block**, and **save them for key, lasting moments** ✅:
 
 > Bijou had spent all her savings trying to get a hat. It hadn’t gone well, to be honest. But with Gonathon’s encouragement—and his [generous donation](https://...)—she couldn’t quit now.
 >
@@ -62,10 +62,10 @@ These don’t contribute to character or story. Watch out for and cut fluff such
 
 **Notes**
 
-* **Relationship cards first.**
-  In your recap, always place relationship developments above the individual character summaries.
+-   **Relationship cards first.**
+    In your recap, always place relationship developments above the individual character summaries.
 
-* **Node cards should lead naturally into the relationship.**
+-   **Node cards should lead naturally into the relationship.**
 
 Example:
 
@@ -73,9 +73,9 @@ Example:
 >
 > But would Shiori even give him another chance? (see [Shiori-Gonathon](#edge:shiori-gonathon))
 
-* **Include meta tags at the start of each card"**
-<img width="376" height="181" alt="edge-example" src="https://github.com/user-attachments/assets/a749d637-8e9f-4908-a055-a3678a1fc65f" />
-<img width="333" height="150" alt="node-example" src="https://github.com/user-attachments/assets/ae928883-2715-4f43-ab8e-a1a54cc55694" />
+-   **Include meta tags at the start of each card"**
+    <img width="376" height="181" alt="edge-example" src="https://github.com/user-attachments/assets/a749d637-8e9f-4908-a055-a3678a1fc65f" />
+    <img width="333" height="150" alt="node-example" src="https://github.com/user-attachments/assets/ae928883-2715-4f43-ab8e-a1a54cc55694" />
 
 ---
 
@@ -83,8 +83,8 @@ Example:
 
 ### Text
 
-* `[Title](#text:text-id)`
-  Make `.md` files in `recap/texts/chapter3/` with the title as the first line.
+-   `[Title](#text:text-id)`
+    Make `.md` files in `recap/texts/chapter3/` with the title as the first line.
 
 Example:
 `recap/texts/chapter3/a-knights-tale.md`
@@ -96,27 +96,42 @@ Example:
 
 **Edge and Node**
 
-* **Edge (relationship):** `[label](#edge:character1-character2)`
-  → order doesn't matter
+-   **Edge (relationship):** `[label](#edge:character1-character2)`
+    → order doesn't matter
 
-  Example: `(see [Gigi-Kronii](#edge:gigi-kronii))`
+    Example: `(see [Gigi-Kronii](#edge:gigi-kronii))`
 
-* **Node (character):** `[label](#node:character)`
+-   **Node (character):** `[label](#node:character)`
 
 ---
 
 **Timestamps**
 
-* **Small:** `[label](url)`
-  → for minor moments
+-   **Small:** `[label](url)`
+    → for minor moments
 
-  Example: `[lottery tickets](https://youtube.com?t=5324)`
+    Example: `[lottery tickets](https://youtube.com?t=5324)`
 
-* **Big:** `[label](#embed:url)`
-  → for key moments
+-   **Big:** `[label](#embed:url)`
+    → for key moments
 
-  Example: `[What a happy occasion, huzzah!](#embed:https://youtube.com?t=12550)`
+    Example: `[What a happy occasion, huzzah!](#embed:https://youtube.com?t=12550)`
 
 ---
 
-Let the characters speak through your words. Let each day feel like a lived story, not a list.
+**Fanart and Memes**
+
+Include any memes and fanart at the end of your card like this
+
+```
+## Fanart
+[Fanart 1](url)
+[Fanart 2](url)
+
+## Memes
+[Meme 1](url)
+```
+
+**Example:** [Irys' Chapter 2 Day 2 Recap Raw Text](https://github.com/Hiroreco/enreco-archive/blob/dev/recap-data/chapter2/day2/nodes/irys-c2d2.md?plain=1)
+
+**Example:** [Liz-Nerissa's Chapter 2 Day 2 Relationship Recap Raw Text](https://github.com/Hiroreco/enreco-archive/blob/dev/recap-data/chapter2/day2/edges/liz-nerissa-c2d2.md?plain=1)
