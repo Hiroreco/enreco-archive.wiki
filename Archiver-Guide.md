@@ -12,7 +12,7 @@ Choose a **POV character** to stick with for the entire duration of the event. C
 
 Write your recap in **Markdown**. You can use any editor that supports it—like HackMD or similar.
 
-For a more detailed walkthrough, refer to the [Recap Writing Guide]().
+For a more detailed walkthrough, refer to the [Recap Writing Guide](https://github.com/Hiroreco/enreco-archive/wiki/How-To-Write).
 
 ---
 
