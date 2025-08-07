@@ -1,6 +1,7 @@
 ## Workflow
 
 This is the daily workflow used during the event to help streamline the recap process.
+![ENreco Recap(2)](https://github.com/user-attachments/assets/58d817eb-2425-4f26-9cce-1e2802d7d8af)
 
 ---
 
