@@ -35,6 +35,8 @@ To create a new recap, make a `.md` file in the correct folder.
 -   Node recaps: `liz-c2d5`, `nerissa-c2d8`, `gigi-c2d4`
 -   Edge recaps: `liz-nerissa-c2d5`, `gigi-cecilia-c2d7`
 
+**Example:** `recap-data/chapter2/day2/nodes/irys-c2d2.md`
+
 ⚠️ **Character names (`liz`, `nerissa`, etc.) must come from the official list in [Notes](https://github.com/Hiroreco/enreco-archive/wiki/Notes). Do not use unofficial names.**
 
 -   Node recaps go in the `nodes` folder
