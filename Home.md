@@ -1,4 +1,4 @@
-**Welcome to the ENreco Archive Wiki!**
+## Welcome to the ENreco Archive Wiki!
 
 Depending on your role, here are the resources to help you get started—or to refresh your memory on what to do:
 
