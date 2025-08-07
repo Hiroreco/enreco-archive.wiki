@@ -93,6 +93,8 @@ Example:
 
 <img width="378" height="171" alt="text-example" src="https://github.com/user-attachments/assets/287997f7-5cb6-4c75-97e6-5fe2fee960c7" />
 
+**Example:** [A Knight's Tale Raw Text](https://github.com/Hiroreco/enreco-archive/blob/dev/recap-data/texts/other-writings/a-knights-tale.md?plain=1)
+
 ---
 
 **Edge and Node**
