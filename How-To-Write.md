@@ -1,4 +1,6 @@
-**Don't do this ❌**
+## How to write 101
+
+### Don't do this ❌
 
 -   **Don't just list things out:**
 
@@ -20,7 +22,7 @@ These don’t contribute to character or story. Watch out for and cut fluff such
 
 ---
 
-**Do this ✅**
+### Do this ✅
 
 -   **Choose one part to emphasize.**
     You don’t need to include everything that happened—just focus on what matters to the character’s ongoing story.
@@ -60,7 +62,7 @@ These don’t contribute to character or story. Watch out for and cut fluff such
 
 ---
 
-**Notes**
+### Notes
 
 -   **Relationship cards first.**
     In your recap, always place relationship developments above the individual character summaries.
@@ -80,9 +82,19 @@ Example:
 
 ---
 
-**Tag reference**
+### Before submitting your work
 
-### Text
+-   Is your recap under 900 words? If it's too long, trim it down.
+-   Does your recap tell a cohesive story, rather than just listing events?
+-   Does it continue the ongoing narrative arc of the character(s)?
+-   Have you moved all relationship developments into separate relationship cards?
+-   Have you included timestamps where appropriate?
+-   Were there any special texts (e.g., _A Knight’s Tale_, letters, poems)? If so, have you added them using the correct format from the guide?
+-   For major relationship cards, did you check the context from the other character’s POV?
+
+### Tag reference
+
+#### Text
 
 -   `[Title](#text:text-id)`
     Make `.md` files in `recap/texts/chapter3/` with the title as the first line.
@@ -97,7 +109,7 @@ Example:
 
 ---
 
-**Edge and Node**
+#### Edge and Node\*\*
 
 -   **Edge (relationship):** `[label](#edge:character1-character2)`
     → order doesn't matter
@@ -108,7 +120,7 @@ Example:
 
 ---
 
-**Timestamps**
+#### Timestamps
 
 -   **Small:** `[label](url)`
     → for minor moments
@@ -122,7 +134,7 @@ Example:
 
 ---
 
-**Fanart and Memes**
+#### Fanart and Memes
 
 Include any memes and fanart at the end of your card like this
 
