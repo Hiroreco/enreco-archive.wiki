@@ -18,7 +18,7 @@
 #### Chapter 1
 
 ```js
-[king-of-libestal]
+[king]
 ```
 
 #### Chapter 2
