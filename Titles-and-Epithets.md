@@ -9,7 +9,7 @@ Stain King<br>
 
 ### Princesses
 Princess Iphania<br>
-Princess Bijou<br>
+[Former] Princess Bijou<br>
 Stain Princess<br>
 
 ### Lords and Ladies
