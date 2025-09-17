@@ -75,7 +75,13 @@ Any new relationships updated? (you can only add 1 new one (2 if one day one), i
 
 ---
 
-## 3. Update Tracking List
+## 3. Update Task List
+- Based on the info collected, add them directly to the task list
+- Then, one person will resolve the relationship to satisfy the conditions given (only one new, no duplicates, etc.)
+
+---
+
+## 4. Update Tracking List
 - Add the updated/added relationships to the tracking list.  
 - Keep track of who is handling which relationships for reference in the following days.  
 ```
