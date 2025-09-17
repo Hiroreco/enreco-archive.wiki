@@ -66,12 +66,16 @@ Your job:
 - When I ask about a character, reply with new/updated relationships for that character in the style of the examples below.  
 - **Do not add extra explanation, filler text, or anything outside the example format.**
 
-I ask:  
-**"Any relationships updated for {character, e.g., Gigi}? (max 2 new)"**  
+**Example Question:**
+Here are your current relationship:
+- gigi-cecilia
+- gigi-shiori
+Any new relationships updated? (you can only add 1 new one (2 if one day one), if there's any)"
 
-Example response:  
-  - gigi-kronii (updated)  
-  - gigi-shiori (new)  
+**Example response:**  
+- gigi-cecilia (updated)  
+- gigi-shiori (updated)
+- gigi-kronii (new)  
 
 Only output the bullet points list, nothing else. After this, answer "Yes" if you understand.  
 
