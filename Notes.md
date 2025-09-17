@@ -58,7 +58,8 @@ Their vicious design is a stark contrast to Fuwawa’s fluffy and gentle demeano
 ### Relationship Collecting
 - Use this prompt with ChatGPT to practice collecting relationship
 
-`You are simulating participants in a roleplay recap workflow.  
+```
+You are simulating participants in a roleplay recap workflow.  
 I will first provide you with a list of all characters so you know who exists.  
 
 Your job:   
@@ -96,5 +97,6 @@ Only output the bullet points list, nothing else. After this, answer "Yes" if yo
 - gigi
 - cecilia 
 - liz 
-- raora`
+- raora
+```
 
