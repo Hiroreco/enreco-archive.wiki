@@ -54,8 +54,8 @@ This is the daily workflow used during the event to help streamline the recap pr
 - Go to each person.  
 - Send them their current relationships.  
 
-**Example Question:**
 ```
+**Example Question:**
 Here are your current relationship:
 - gigi-cecilia
 - gigi-shiori
@@ -65,6 +65,7 @@ Any new relationships updated? (you can only add 1 new one (2 if one day one), i
 - gigi-cecilia (updated)  
 - gigi-shiori (updated)
 - gigi-kronii (new)  
+```
 
 ## 2. Untangle
 - Each person can only take **1 new relationship** (except Hiro).  
