@@ -48,3 +48,39 @@ This is the daily workflow used during the event to help streamline the recap pr
 -   When all looks good, the **main site** is updated and published for the world to see.
 
 ---
+
+# Relationship Update Steps
+## 1. Collect
+- Go to each person.  
+- Send them their current relationships.  
+
+### If Day 1:
+Ask:  
+**"Any new relationships added for {character, e.g., Gigi}? (max 2)"**  
+
+Example response:  
+- gigi-cecilia (new)  
+- gigi-kronii (new)  
+
+### If Day 2 onwards:
+Ask:  
+**"Any new relationships updated for {character, e.g., Gigi}?"**  
+
+Example response:  
+- gigi-kronii (updated)  
+- gigi-shiori (new)  
+
+---
+
+## 2. Untangle
+- Each person can only take **1 new relationship** (except Hiro).  
+- If one new → assign directly to that person.  
+- If two new → pass one to another POV (if they don’t have any).  
+- If someone has more than 1 new, consult them directly to confirm if they can handle it. If not, remove one.  
+
+---
+
+## 3. Update Tracking List
+- Add the updated/added relationships to the tracking list.  
+- Keep track of who is handling which relationships for reference in the following days.  
+```
