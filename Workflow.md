@@ -54,23 +54,17 @@ This is the daily workflow used during the event to help streamline the recap pr
 - Go to each person.  
 - Send them their current relationships.  
 
-### If Day 1:
-Ask:  
-**"Any new relationships added for {character, e.g., Gigi}? (max 2)"**  
+**Example Question:**
+```
+Here are your current relationship:
+- gigi-cecilia
+- gigi-shiori
+Any new relationships updated? (you can only add 1 new one (2 if one day one), if there's any)"**  
 
-Example response:  
-- gigi-cecilia (new)  
+**Example response:**  
+- gigi-cecilia (updated)  
+- gigi-shiori (updated)
 - gigi-kronii (new)  
-
-### If Day 2 onwards:
-Ask:  
-**"Any new relationships updated for {character, e.g., Gigi}?"**  
-
-Example response:  
-- gigi-kronii (updated)  
-- gigi-shiori (new)  
-
----
 
 ## 2. Untangle
 - Each person can only take **1 new relationship** (except Hiro).  
