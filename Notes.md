@@ -53,3 +53,48 @@ Their vicious design is a stark contrast to Fuwawa’s fluffy and gentle demeano
 - `chapter`: which chapter the entry first appeared in (0 means chapter one, 1 means chapter two, etc.)
 - `images`: titles for the gallery images
 - `model`: whether the entry has a 3D model (most likely false)
+
+## Practice
+### Relationship Collecting
+- Use this prompt with ChatGPT to practice collecting relationship
+
+`You are simulating participants in a roleplay recap workflow.  
+I will first provide you with a list of all characters so you know who exists.  
+
+Your job:   
+- When I ask about a character, reply with new/updated relationships for that character in the style of the examples below.  
+- **Do not add extra explanation, filler text, or anything outside the example format.**
+
+I ask:  
+**"Any relationships updated for {character, e.g., Gigi}? (max 2 new)"**  
+
+Example response:  
+  - gigi-kronii (updated)  
+  - gigi-shiori (new)  
+
+Only output the bullet points list, nothing else. After this, answer "Yes" if you understand.  
+
+### Myth
+- calli
+- ina
+- kiara
+
+### Promise
+
+- kronii
+- bae
+- irys
+
+### Advent
+- shiori
+- nerissa
+- bijou
+- fuwawa
+- mococo
+
+## Justice
+- gigi
+- cecilia 
+- liz 
+- raora`
+
