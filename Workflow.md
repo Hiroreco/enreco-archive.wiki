@@ -67,6 +67,8 @@ Any new relationships updated? (you can only add 1 new one, 2 if it's day one)"
 ```
 
 ## 2. Untangle
+- Based on the info collected, add them directly to the task list
+- Then, one person will resolve the relationship to satisfy the conditions given (only one new, no duplicates, etc.)
 - Each person can only take **1 new relationship** (except Hiro).  
 - If one new → assign directly to that person.  
 - If two new → pass one to another POV (if they don’t have any).  
@@ -74,11 +76,5 @@ Any new relationships updated? (you can only add 1 new one, 2 if it's day one)"
 
 ---
 
-## 3. Update Task List
-- Based on the info collected, add them directly to the task list
-- Then, one person will resolve the relationship to satisfy the conditions given (only one new, no duplicates, etc.)
-
----
-
-## 4. Update Tracking List
+## 3. Update Tracking List
 - Add the updated/added relationships to the incrementing [tracking list.](https://github.com/Hiroreco/enreco-archive/issues/173)  
