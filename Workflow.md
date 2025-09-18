@@ -51,15 +51,13 @@ This is the daily workflow used during the event to help streamline the recap pr
 
 # Relationship Update Steps
 ## 1. Collect
-- Go to each person.  
-- Send them their current relationships.  
-
+- Go to each person and gather updated relationships 
 ```
 **Example Question:**
 Here are your current relationship:
 - gigi-cecilia
 - gigi-shiori
-Any new relationships updated? (you can only add 1 new one (2 if one day one), if there's any)"
+Any new relationships updated? (you can only add 1 new one, 2 if it's day one)"
 
 **Example response:**  
 - gigi-cecilia (updated)  
@@ -82,6 +80,5 @@ Any new relationships updated? (you can only add 1 new one (2 if one day one), i
 ---
 
 ## 4. Update Tracking List
-- Add the updated/added relationships to the tracking list.  
-- Keep track of who is handling which relationships for reference in the following days.  
+- Add the updated/added relationships to the incrementing tracking list.  
 ```
