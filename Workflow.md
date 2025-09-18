@@ -80,4 +80,4 @@ Any new relationships updated? (you can only add 1 new one, 2 if it's day one)"
 ---
 
 ## 4. Update Tracking List
-- Add the updated/added relationships to the incrementing tracking list.  
+- Add the updated/added relationships to the incrementing [tracking list.](https://github.com/Hiroreco/enreco-archive/issues/173)  
