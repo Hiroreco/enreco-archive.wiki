@@ -51,7 +51,8 @@ This is the daily workflow used during the event to help streamline the recap pr
 
 # Relationship Update Steps
 ## 1. Collect
-- Go to each person and gather updated relationships 
+- Go to each person and gather updated relationships
+- Reference [the tracking list](https://github.com/Hiroreco/enreco-archive/issues/173) to send them their current relationships 
 ```
 **Example Question:**
 Here are your current relationship:
