@@ -33,8 +33,10 @@ This is the daily workflow used during the event to help streamline the recap pr
 #### 4. **Submitting Work**
 
 -   **Walt** will draw the updated relationship chart based on the checklist.
--   **Timestampers** submit their timestamp links to Hiro.
--   **Archivers** submit their recaps following the [submission guide](https://github.com/Hiroreco/enreco-archive/wiki/Archiver-Guide).
+-   **Timestampers** submit their timestamp links to Sloth.
+-   For **Archivers**, follow this process: 
+  - [tba]
+following the [submission guide](https://github.com/Hiroreco/enreco-archive/wiki/Archiver-Guide).
 
 > Every submission automatically updates the checklist and sends a bot message to the Discord channel.
 > For example, when a timestamper submits their work, the corresponding archiver will get pinged.
