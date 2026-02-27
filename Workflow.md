@@ -70,11 +70,8 @@ Any new relationships updated? (you can only add 1 new one, 2 if it's day one)"
 
 ## 2. Untangle
 - Based on the info collected, add them directly to the task list
-- Then, Sloth will resolve the relationship to satisfy the conditions given (only one new, no duplicates, etc.)
-- Each person can only take **1 new relationship** (except Hiro).  
-- If one new → assign directly to that person.  
-- If two new → pass one to another POV (if they don’t have any).  
-- If someone has more than 1 new, consult them directly to confirm if they can handle it. If not, remove one.  
+- Then, Sloth will resolve the relationship to satisfy the conditions given (use the custom untangle tool I built.) 
+- If someone has more than 1 new, consult them directly to confirm if they can handle it. If not, remove them.  
 
 ---
 
