@@ -63,10 +63,6 @@ These don’t contribute to character or story. Watch out for and cut fluff such
 ---
 
 ### Notes
-
--   **Relationship cards first.**
-    In your recap, always place relationship developments above the individual character summaries.
-
 -   **Node cards should lead naturally into the relationship.**
 
 Example:
