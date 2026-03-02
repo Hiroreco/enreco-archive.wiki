@@ -20,6 +20,6 @@ For a more detailed walkthrough, refer to the [Recap Writing Guide](https://gith
 
 **Example:** [Liz-Nerissa's Chapter 2 Day 2 Relationship Recap](https://github.com/Hiroreco/enreco-archive/blob/dev/recap-data/chapter2/day2/edges/liz-nerissa-c2d2.md)
  
-### Updating a recap
+### ✦ Updating a recap
 If the work has already been submitted, but you have changes you want to make, change it directly on the *HackMD* note, then refer to a proofreader or web developer on the server to submit the updated work.
 
