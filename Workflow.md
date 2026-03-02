@@ -36,7 +36,7 @@ This is the daily workflow used during the event to help streamline the recap pr
 +   **Timestampers** submit their timestamp links to Sloth.
 
 For **Archivers**, follow this process: 
-- Writer your recap on the team's HackMD
+-  Write your recap on the team's HackMD
 -  After you're done, check off the checkbox on the Github's checklist. Doing this will automatically ping the corresponding **proofreader.**
 -  **Proofreaders** check the recaps, fix them, then commit the file to the repository following the [submission guide](https://github.com/Hiroreco/enreco-archive/wiki/Archiver-Guide).
 -  An entry is marked done if it's automatically ~~crossed off~~ on the checklist.
