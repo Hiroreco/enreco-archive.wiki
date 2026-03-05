@@ -12,8 +12,8 @@ Depending on your role, here are the resources to help you get started—or to r
     -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/Timestamper-Guide)
 
 -   **Proofreaders**
-
-    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/Proofreader-Guide)
+    -   [General Guide]()
+    -   [Proofreading Guide](https://github.com/Hiroreco/enreco-archive/wiki/Proofreader-Guide)
 
 -   **Workflow**
 
