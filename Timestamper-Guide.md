@@ -21,12 +21,6 @@ Here’s how to gather and submit your work:
     -   ...
     ```
 
--   Send the link to **@Hiro**. They’ll mark your work as submitted and notify the corresponding archiver.
-
----
-
-### ✦ Proofreading
-
-Will add later.
+-   Send the link to **@Sloth**. They’ll mark your work as submitted and notify the corresponding archiver.
 
 ---
