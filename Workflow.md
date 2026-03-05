@@ -15,7 +15,7 @@ This is the daily workflow used during the event to help streamline the recap pr
 #### 2. **Collect and Update**
 
 -   Around **1 AM JST**, after most streams have ended, a global ping will signal the start of the collecting process.
--   Team leads (Sloth, Nuk and Firey) will DM each archiver to check for updates on their POV’s relationships.
+-   Proofreaders (Sloth, Nuk, Derp, and Hiro (firey if he's available)) will DM each archiver to check for updates on their POV’s relationships.
 -   On **Day 1**, since no relationships have been formed yet, you’ll only be asked to list newly added ones.
 -   From **Day 2** onward, team leads will provide a list of current relationships and ask which ones have changed, along with any new additions.
 -   This information will be compiled into the **task checklist**.
