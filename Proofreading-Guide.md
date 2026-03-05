@@ -1,4 +1,4 @@
-## Proofreader Guide
+## Proofreading Guide
 A proofreader's job is simple: make sure the recaps are error-free, easy to read, and factually accurate. Once you're done, mark it off using the provided checklist.
 ---
 Below is a list of common mistakes you'll encounter while proofreading. Don’t be discouraged by how many there are or if you’re unfamiliar with some of them. The good news is that your brain often knows more than you think—simply reading a card three times will help you catch most errors. If something sounds off when you read it aloud, there’s probably a mistake.
