@@ -4,17 +4,17 @@ Depending on your role, here are the resources to help you get started—or to r
 
 -   **Archivers**
 
-    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/Archiver-Guide)
-    -   [Recap Writing Guide](https://github.com/Hiroreco/enreco-archive/wiki/How-To-Write)
+    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/1.-Writer-Guide)
+    -   [Recap Writing Guide](https://github.com/Hiroreco/enreco-archive/wiki/4.-How-to-write)
 
 -   **Timestampers**
 
-    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/Timestamper-Guide)
+    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/3.-Timestamper-Guide)
 
 -   **Proofreaders**
-    -   [General Guide]()
-    -   [Proofreading Guide](https://github.com/Hiroreco/enreco-archive/wiki/Proofreader-Guide)
+    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/2.-Proofreader-Guide)
+    -   [Proofreading Guide](https://github.com/Hiroreco/enreco-archive/wiki/5.-How-to-proofread)
 
 -   **Workflow**
 
-    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/Workflow)
+    -   [General Guide](https://github.com/Hiroreco/enreco-archive/wiki/0.-Workflow)
